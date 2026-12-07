@@ -95,3 +95,14 @@ D:\Work\Visual_C++\Project\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.csp
 D:\Work\Visual_C++\Project\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.dll
 D:\Work\Visual_C++\Project\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.pdb
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.csprojAssemblyReference.cache
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\bin\Debug\NLog.config
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\bin\Debug\NLog.xsd
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\bin\Debug\LogLibrary.dll
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\bin\Debug\LogLibrary.pdb
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\bin\Debug\NLog.dll
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\bin\Debug\NLog.xml
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.csprojAssemblyReference.cache
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.csproj.CoreCompileInputs.cache
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.csproj.CopyComplete
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.dll
+D:\Work\GitHub\atOpticalDecenter\LogLibrary\obj\Debug\LogLibrary.pdb

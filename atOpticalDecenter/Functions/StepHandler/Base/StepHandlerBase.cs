@@ -370,11 +370,43 @@ namespace atOpticalDecenter.Functions.StepHandler.Base
             //    }
             //}
             // 20261119 BTS PDT 검사 기준 변경에 따른 모든 시리즈 동일 합/불 조건 변경
-            if ((mInspectResultData.fOpticalEccentricAngle >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle <= mWorkParam._LEDInspectionDivergenceHMaxAngle))
-                mInspectResultData.bTotalResult = true;
-            else
-                mInspectResultData.bTotalResult = false;            
+            if (mWorkParam._ProductSeries == 1)         //BTF
+            {
+                if (mWorkParam._ProductType == 2)       // 확산반사형(DDT)
+                {
+                    if (mWorkParam._ProductDistance == 100F)
+                    {
+                        if ((mInspectResultData.fOpticalEccentricAngle_V < 0) && (mInspectResultData.fOpticalEccentricAngle_V >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle_V <= mWorkParam._LEDInspectionDivergenceHMaxAngle))
+                            mInspectResultData.bTotalResult = true;
+                        else
+                            mInspectResultData.bTotalResult = false;
+                    }
+                    else
+                    {
+                        if ((mInspectResultData.fOpticalEccentricAngle >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle <= mWorkParam._LEDInspectionDivergenceHMaxAngle)
+                            )
+                            mInspectResultData.bTotalResult = true;
+                        else
+                            mInspectResultData.bTotalResult = false;
+                    }
 
+                }
+                else
+                {
+                    if ((mInspectResultData.fOpticalEccentricAngle >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle <= mWorkParam._LEDInspectionDivergenceHMaxAngle)
+                        )
+                        mInspectResultData.bTotalResult = true;
+                    else
+                        mInspectResultData.bTotalResult = false;
+                }
+            }
+            else
+            {
+                if ((mInspectResultData.fOpticalEccentricAngle >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle <= mWorkParam._LEDInspectionDivergenceHMaxAngle))
+                    mInspectResultData.bTotalResult = true;
+                else
+                    mInspectResultData.bTotalResult = false;
+            }
         }
         public InspectResultData UpdateInspectdData()
         {
