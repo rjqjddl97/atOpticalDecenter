@@ -376,7 +376,8 @@ namespace atOpticalDecenter.Functions.StepHandler.Base
                 {
                     if (mWorkParam._ProductDistance == 100F)
                     {
-                        if ((mInspectResultData.fOpticalEccentricAngle_V < 0) && (mInspectResultData.fOpticalEccentricAngle_V >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle_V <= mWorkParam._LEDInspectionDivergenceHMaxAngle))
+                        //if ((mInspectResultData.fOpticalEccentricAngle_V < 0) && (mInspectResultData.fOpticalEccentricAngle_V >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle_V <= mWorkParam._LEDInspectionDivergenceHMaxAngle))
+                        if ((mInspectResultData.fOpticalEccentricAngle_V < 0) && (mInspectResultData.fOpticalEccentricAngle >= mWorkParam._LEDInspectionDivergenceHMinAngle) && (mInspectResultData.fOpticalEccentricAngle <= mWorkParam._LEDInspectionDivergenceHMaxAngle))
                             mInspectResultData.bTotalResult = true;
                         else
                             mInspectResultData.bTotalResult = false;
