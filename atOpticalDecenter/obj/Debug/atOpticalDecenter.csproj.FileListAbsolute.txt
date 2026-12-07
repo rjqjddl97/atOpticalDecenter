@@ -1046,7 +1046,6 @@ D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\bin\Debug\e
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\bin\Debug\ja\DevExpress.XtraNavBar.v18.2.resources.dll
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\bin\Debug\ru\DevExpress.XtraNavBar.v18.2.resources.dll
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.csprojAssemblyReference.cache
-D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.exe.config
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.atOpticalDecenter.resources
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\obj\Debug\CustomPages.LedSpotInspectionInfomation.resources
 D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\obj\Debug\CustomPages.MotionControl.resources
@@ -1535,3 +1534,5 @@ D:\Work\GitHub\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.c
 D:\Work\GitHub\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.csproj.CopyComplete
 D:\Work\GitHub\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.exe
 D:\Work\GitHub\atOpticalDecenter\atOpticalDecenter\obj\Debug\atOpticalDecenter.pdb
+D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\bin\Debug\PylonC.NET.dll
+D:\Work\Programming\C_Sharp\2025\atOpticalDecenter\atOpticalDecenter\bin\Debug\PylonC.NET.xml
